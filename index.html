@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Music (Optional, user initiates) -->
+    <!-- <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- UI Overlay -->
+        <div id="ui-layer">
+            <div id="score-board">
+                <span>❤️ Love Meter: </span>
+                <div class="progress-bar">
+                    <div id="love-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1> Dear rachana, 
+                Catch the Love!</h1>
+            <p>if you Catch enough hearts,  you will get a special question...</p>
+            <button id="start-btn" class="btn">Start Game</button>
+        </div>
+
+        <!-- Proposal Modal (Hidden initially) -->
+        <div id="proposal-screen" class="screen hidden">
+            <div class="proposal-content">
+                <p class="sub-text">You caught my heart! Now I have to ask...</p>
+                <h1>Are you my Valentine?</h1>
+                <div class="buttons">
+                    <button id="yes-btn" class="btn yes-btn">YES!</button>
+                    <button id="no-btn" class="btn no-btn">No</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Celebration Overlay -->
+        <div id="celebration-screen" class="screen hidden">
+            <h1>Happy rose dayyy! pukuliii 🌹 </h1>
+            <p>गुलाफको रङ्ग भन्दा गाढा हाम्रो माया होस्<br>
+हरेक काँडालाई पन्छाउने हाम्रो एउटै छाया होस्.<br>
+तिम्रो ओठको मुस्कान कहिल्यै फिक्का नहोस्<br>
+सधैँ खुसीले भरिएको तिम्रो यो काया होस्.😘🫶🏻<br>
+
+
+
+                Happy roseee 🌹 dayyy baccha ♥️<br> 
+
+I can give you a rose to be on my knees down ,<br> I can't ask you physically to let's go somewhere but even if it's virtually I am kneeling down and asking youuu forr forever ,<br> 😘🫶🏻, to be love of my life 😋 happyyy rose 🌹 dayy once again babe. 
+
+<br> Bacchaets <br>reflect like rose , 🌹 let's be the symbol and asperation of love for othersss babyy 😘 <br>let's bloom like rose forever 🤞🏻 .<br> 
+
+
+I love you bacchaaaa 😋♥️🫶🏻
+
+</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
